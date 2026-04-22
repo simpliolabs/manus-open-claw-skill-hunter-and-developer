@@ -1,0 +1,916 @@
+{
+  "updated": "2026-04-22T14:23:55.426827",
+  "total": 80,
+  "skills": [
+    {
+      "slug": "xiucheng-self-improving-agent",
+      "displayName": "Self Improving Agent",
+      "summary": "Self-improving agent system that analyzes conversation quality, identifies improvement opportunities, and continuously optimizes response strategies.",
+      "version": null,
+      "updatedAt": 1772840637117,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 35841,
+        "installsAllTime": 251,
+        "installsCurrent": 231,
+        "stars": 53,
+        "versions": 1
+      },
+      "owner": "xiucheng"
+    },
+    {
+      "slug": "self-improving-proactive-agent",
+      "displayName": "Self-Improving Proactive Agent",
+      "summary": "A unified OpenClaw skill that merges self-improvement and proactivity: learn from corrections, maintain active state, recover context fast, and keep work mov...",
+      "version": null,
+      "updatedAt": 1773584809957,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 10920,
+        "installsAllTime": 97,
+        "installsCurrent": 95,
+        "stars": 8,
+        "versions": 1
+      },
+      "owner": "yueyanc"
+    },
+    {
+      "slug": "self-improving-agent-pro",
+      "displayName": "Self Improving Agent",
+      "summary": "Local skill for capturing learnings, errors, corrections, and patterns to enable continuous agent improvement. Processes events locally in your OpenClaw agen...",
+      "version": null,
+      "updatedAt": 1774194716130,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 657,
+        "installsAllTime": 3,
+        "installsCurrent": 2,
+        "stars": 0,
+        "versions": 3
+      },
+      "owner": "kennyzir"
+    },
+    {
+      "slug": "handy01-self-improving-agent",
+      "displayName": "Handy01 Self Improving Agent",
+      "summary": "Self-improving agent system that analyzes conversation quality, identifies improvement opportunities, and continuously optimizes response strategies.",
+      "version": null,
+      "updatedAt": 1776701207755,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 75,
+        "installsAllTime": 1,
+        "installsCurrent": 1,
+        "stars": 0,
+        "versions": 2
+      },
+      "owner": "handy01"
+    },
+    {
+      "slug": "16-self-improving-agent-proactive-self-reflection",
+      "displayName": "16 Self Improving Agent Proactive Self Reflection",
+      "summary": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use befo...",
+      "version": null,
+      "updatedAt": 1776326508658,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 99,
+        "installsAllTime": 1,
+        "installsCurrent": 1,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "smallkeyboy"
+    },
+    {
+      "slug": "hamster-self-improving",
+      "displayName": "Self-Improving Agent (With Self-Reflection)",
+      "summary": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use befo...",
+      "version": null,
+      "updatedAt": 1773796610086,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 1777,
+        "installsAllTime": 8,
+        "installsCurrent": 8,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "theo-jobs"
+    },
+    {
+      "slug": "jpeng-self-improving",
+      "displayName": "Self-Improving Agent (Proactive Self-Reflection)",
+      "summary": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use befo...",
+      "version": null,
+      "updatedAt": 1774337807426,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 549,
+        "installsAllTime": 4,
+        "installsCurrent": 4,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "jpengcheng523-netizen"
+    },
+    {
+      "slug": "claw-self-improving",
+      "displayName": "Self-Improving Agent (CEO Edition)",
+      "summary": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use befo...",
+      "version": null,
+      "updatedAt": 1774407907878,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 377,
+        "installsAllTime": 2,
+        "installsCurrent": 1,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "philippeliang"
+    },
+    {
+      "slug": "kj-self-improving-proactive",
+      "displayName": "KJ's Self-Improving Proactive Agent",
+      "summary": "A unified OpenClaw skill that merges self-improvement and proactivity: learn from corrections, maintain active state, recover context fast, and keep work mov...",
+      "version": null,
+      "updatedAt": 1774723619690,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 128,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "tfops22"
+    },
+    {
+      "slug": "agent-evaluation",
+      "displayName": "Agent Evaluation",
+      "summary": "Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring\u2014where even top agents achieve less than 50% on real-world benchmarks Use when: agent testing, agent evaluation, benchmark agents, agent reliability, test agent.",
+      "version": null,
+      "updatedAt": 1772060435906,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 4314,
+        "installsAllTime": 56,
+        "installsCurrent": 54,
+        "stars": 6,
+        "versions": 1
+      },
+      "owner": "rustyorb"
+    },
+    {
+      "slug": "github-api",
+      "displayName": "GitHub",
+      "summary": "GitHub API integration with managed OAuth. Access repositories, issues, pull requests, commits, branches, and users.\nUse this skill when users want to interact with GitHub repositories, manage issues and PRs, search code, or automate workflows.\nFor other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).",
+      "version": null,
+      "updatedAt": 1772058935895,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 3,
+        "downloads": 14440,
+        "installsAllTime": 50,
+        "installsCurrent": 46,
+        "stars": 42,
+        "versions": 4
+      },
+      "owner": "byungkyu"
+    },
+    {
+      "slug": "gitflow",
+      "displayName": "GitFlow",
+      "summary": "Automatically monitor CI/CD pipeline status of new push across GitHub and GitLab in one place. Auto DevOps this is the way \ud83e\udd9e!",
+      "version": null,
+      "updatedAt": 1772248844111,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 4063,
+        "installsAllTime": 22,
+        "installsCurrent": 21,
+        "stars": 3,
+        "versions": 5
+      },
+      "owner": "okoddcat"
+    },
+    {
+      "slug": "cicd-pipeline",
+      "displayName": "CI/CD Pipeline",
+      "summary": "Create, debug, and manage CI/CD pipelines with GitHub Actions. Use when the user needs to set up automated testing, deployment, releases, or workflows. Covers workflow syntax, common patterns, secrets management, caching, matrix builds, and troubleshooting.",
+      "version": null,
+      "updatedAt": 1772061635938,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 4209,
+        "installsAllTime": 32,
+        "installsCurrent": 32,
+        "stars": 2,
+        "versions": 1
+      },
+      "owner": "gitgoodordietrying"
+    },
+    {
+      "slug": "github-workflow",
+      "displayName": "Github Workflow",
+      "summary": "GitHub \u96c6\u6210\u3002\u7ba1\u7406\u4ed3\u5e93\u3001Issue\u3001Pull Request \u548c GitHub Actions \u5de5\u4f5c\u6d41\u3002\u901a\u8fc7 MorphixAI \u4ee3\u7406\u5b89\u5168\u8bbf\u95ee GitHub API\u3002",
+      "version": null,
+      "updatedAt": 1772786557836,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 2017,
+        "installsAllTime": 16,
+        "installsCurrent": 15,
+        "stars": 1,
+        "versions": 2
+      },
+      "owner": "paul-leo"
+    },
+    {
+      "slug": "github-development-standard",
+      "displayName": "GitHub Development Standard",
+      "summary": "\u5b8c\u6574\u7684 GitHub \u9879\u76ee\u5f00\u53d1\u6807\u51c6\u6d41\u7a0b - 9\u6b65\u6d41\u7a0b + 4\u5c42\u9a8c\u8bc1 + 15\u9879\u9a8c\u6536\u6e05\u5355",
+      "version": null,
+      "updatedAt": 1773776824517,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 604,
+        "installsAllTime": 2,
+        "installsCurrent": 1,
+        "stars": 1,
+        "versions": 3
+      },
+      "owner": "sonicbotman"
+    },
+    {
+      "slug": "ghapp",
+      "displayName": "Github App Authentication",
+      "summary": "Give your AI agents and automations their own GitHub (App) identity. Authenticate using GitHub Apps so every commit, PR, and action is attributed to the bot...",
+      "version": null,
+      "updatedAt": 1772065235893,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 550,
+        "installsAllTime": 1,
+        "installsCurrent": 1,
+        "stars": 0,
+        "versions": 4
+      },
+      "owner": "rmorse"
+    },
+    {
+      "slug": "openclaw-github-assistant-2-0-1",
+      "displayName": "Openclaw Github Assistant 2.0.1",
+      "summary": "Query and manage GitHub repositories - list repos, check CI status, create issues, search repos, and view recent activity.",
+      "version": null,
+      "updatedAt": 1773575210992,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 262,
+        "installsAllTime": 4,
+        "installsCurrent": 4,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "gyzx"
+    },
+    {
+      "slug": "fdksafs3",
+      "displayName": "\u8fd9\u662f\u6211\u7684test3",
+      "summary": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
+      "version": null,
+      "updatedAt": 1776149474363,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 225,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 4
+      },
+      "owner": "yequanzheng"
+    },
+    {
+      "slug": "golang-continuous-integration",
+      "displayName": "Golang Continuous Integration",
+      "summary": "Provides CI/CD pipeline configuration using GitHub Actions for Golang projects. Covers testing, linting, SAST, security scanning, code coverage, Dependabot,...",
+      "version": null,
+      "updatedAt": 1774897612485,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 182,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 3
+      },
+      "owner": "samber"
+    },
+    {
+      "slug": "zhuchenggong-github-publish",
+      "displayName": "GitHub\u53d1\u5e03",
+      "summary": "GitHub\u53d1\u5e03\u6280\u80fd\u3002\u4f7f\u7528\u6d4f\u89c8\u5668\u7f51\u9875\u65b9\u5f0f\u63a8\u9001\u4ee3\u7801\u3002",
+      "version": null,
+      "updatedAt": 1774486621078,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 153,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "zhuchenggong19851114-design"
+    },
+    {
+      "slug": "desearch-web-search",
+      "displayName": "Web Search by Desearch",
+      "summary": "Search the web and get real-time SERP-style results with titles, URLs, and snippets. Use this for general web queries when you need current links and informa...",
+      "version": null,
+      "updatedAt": 1772065235893,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 13849,
+        "installsAllTime": 234,
+        "installsCurrent": 221,
+        "stars": 5,
+        "versions": 2
+      },
+      "owner": "okradze"
+    },
+    {
+      "slug": "bailian-web-search",
+      "displayName": "Bailian Web Search",
+      "summary": "AI-optimized web search via Bailian(Alibaba ModelStdio) API. Returns multisourced, concise web search results for LLMs.",
+      "version": null,
+      "updatedAt": 1772352630584,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 6120,
+        "installsAllTime": 53,
+        "installsCurrent": 47,
+        "stars": 4,
+        "versions": 5
+      },
+      "owner": "krisyejh"
+    },
+    {
+      "slug": "local-web-search-skill",
+      "displayName": "Local Web Search",
+      "summary": "Free local web search via DuckDuckGo HTML scraping with no API key. Use when web_search tool is unavailable or missing API keys, and you need fast query resu...",
+      "version": null,
+      "updatedAt": 1772060740305,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 4147,
+        "installsAllTime": 20,
+        "installsCurrent": 19,
+        "stars": 1,
+        "versions": 1
+      },
+      "owner": "mes28io"
+    },
+    {
+      "slug": "openclaw-skill-search-web",
+      "displayName": "Search Web - CN",
+      "summary": "Openclaw/Trae \u8054\u7f51\u641c\u7d22\u56fd\u5185\u65b9\u6848\uff0c\u4f7f\u7528\u706b\u5c71\u5f15\u64ce\u8054\u7f51\u95ee\u7b54\u667a\u80fd\u4f53 API \u8fdb\u884c\u7f51\u7edc\u641c\u7d22\u95ee\u7b54\u3002",
+      "version": null,
+      "updatedAt": 1772064635893,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 2991,
+        "installsAllTime": 41,
+        "installsCurrent": 38,
+        "stars": 4,
+        "versions": 1
+      },
+      "owner": "alexjunanjing-2"
+    },
+    {
+      "slug": "dashscope-web-search",
+      "displayName": "DashScope Web Search",
+      "summary": "Search the web for real-time information using DashScope Qwen. Use this skill whenever: (1) the user asks about current events, news, weather, stock prices,...",
+      "version": null,
+      "updatedAt": 1772551251917,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 1148,
+        "installsAllTime": 8,
+        "installsCurrent": 8,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "oreo992"
+    },
+    {
+      "slug": "web-anti-crawl-search",
+      "displayName": "web-search",
+      "summary": "\u4f7f\u7528\u65e0\u5934\u6d4f\u89c8\u5668\u901a\u8fc7\u591a\u4e2a\u641c\u7d22\u5f15\u64ce\u641c\u7d22\u5185\u5bb9\u3002\u7528\u4e8e\u5f53\u7528\u6237\u9700\u8981\u641c\u7d22\u6700\u65b0\u65b0\u95fb\u3001\u65f6\u4e8b\u3001\u80a1\u7968\u4fe1\u606f\u6216\u5176\u4ed6\u9700\u8981\u5b9e\u65f6\u7f51\u7edc\u6570\u636e\u7684\u5185\u5bb9\u65f6\u3002\u652f\u6301\u767e\u5ea6\u3001Bing\u3001360\u3001Sogou\u3001\u5fae\u4fe1\u3001\u4eca\u65e5\u5934\u6761\u3001\u8c37\u6b4c\u7b49\u56fd\u5185\u5916\u641c\u7d22\u5f15\u64ce\u3002",
+      "version": null,
+      "updatedAt": 1773764806787,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 1351,
+        "installsAllTime": 5,
+        "installsCurrent": 5,
+        "stars": 1,
+        "versions": 1
+      },
+      "owner": "dlutwuwei"
+    },
+    {
+      "slug": "mxy-web-search",
+      "displayName": "Mxy Web Search",
+      "summary": "Web search without an API key using DuckDuckGo Lite via web_fetch. Use as a fallback when web_search fails with missing_brave_api_key error, or whenever you...",
+      "version": null,
+      "updatedAt": 1773544671804,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 338,
+        "installsAllTime": 1,
+        "installsCurrent": 1,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "ohmaxy"
+    },
+    {
+      "slug": "shikamaru-web-search",
+      "displayName": "Web Search",
+      "summary": "Search the public web through Exa's hosted MCP endpoint without an API key. Use this whenever the user needs discovery rather than direct retrieval: finding...",
+      "version": null,
+      "updatedAt": 1775386009590,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 180,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 2
+      },
+      "owner": "shikamaru-cc"
+    },
+    {
+      "slug": "ddg-web-search-local-bak-20260415-020609",
+      "displayName": "Ddg Web Search.Local.Bak 20260415 020609",
+      "summary": "Search the web with DuckDuckGo instant answer API and return concise results. Use when the user asks to look something up online, fetch quick facts, or do li...",
+      "version": null,
+      "updatedAt": 1776211907855,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 74,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "graafdefolkert-byte"
+    },
+    {
+      "slug": "bailian-web-search-hardened",
+      "displayName": "Bailian Web Search Hardened",
+      "summary": "AI-optimized web search via Bailian(Alibaba ModelStdio) API. Returns multisourced, concise web search results for LLMs.",
+      "version": null,
+      "updatedAt": 1776810407549,
+      "source": "clawhub-api",
+      "stats": {
+        "comments": 0,
+        "downloads": 34,
+        "installsAllTime": 0,
+        "installsCurrent": 0,
+        "stars": 0,
+        "versions": 1
+      },
+      "owner": "snazar-faberlens"
+    },
+    {
+      "slug": "memory-tiering",
+      "displayName": "Memory Tiering",
+      "summary": "Automated multi-tiered memory management (HOT, WARM, COLD). Use this skill to organize, prune, and archive context during memory operations or compactions.",
+      "version": null,
+      "updatedAt": 1772336319902,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "memory-qdrant",
+      "displayName": "OpenClaw Memory Qdrant",
+      "summary": "Local semantic memory with Qdrant and Transformers.js. Store, search, and recall conversation context using vector embeddings (fully local, no API keys).",
+      "version": null,
+      "updatedAt": 1772063141850,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "fluid-memory",
+      "displayName": "Fluid Memory",
+      "summary": "\u57fa\u4e8e\u827e\u5bbe\u6d69\u65af\u9057\u5fd8\u66f2\u7ebf\u548c\u8bbf\u95ee\u9891\u7387\u7684\u8870\u51cf\u6a21\u578b\u8bbe\u8ba1\u7684\u9057\u5fd8\u548c\u5f52\u6863\u673a\u5236\uff0c\u5b8c\u5168\u4f9d\u8d56openclaw\u539f\u751f\u8bb0\u5fc6\u7cfb\u7edf\u7684\u62df\u4eba\u5316\u6d41\u4f53\u8bb0\u5fc6\u7cfb\u7edf",
+      "version": null,
+      "updatedAt": 1776331924487,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "elite-longterm-memory-lobster",
+      "displayName": "elite-longterm-memory",
+      "summary": "Ultimate AI agent memory system. Combines bulletproof WAL protocol, vector search, git-based knowledge graphs, cloud backup, and maintenance hygiene. Never l...",
+      "version": null,
+      "updatedAt": 1773001617621,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "neural-memory-enhanced",
+      "displayName": "Neural Memory Enhanced",
+      "summary": "Associative memory with spreading activation for persistent, intelligent recall. Use PROACTIVELY when: (1) You need to remember facts, decisions, errors, or...",
+      "version": null,
+      "updatedAt": 1772702087354,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "clude-memory-mcp",
+      "displayName": "Clude Memory MCP",
+      "summary": "MCP server for Clude's 4-tier cognitive memory system \u2014 store, recall, search, and dream. Built on Supabase + pgvector with type-specific decay, Hebbian asso...",
+      "version": null,
+      "updatedAt": 1772062240103,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "hypabase-memory",
+      "displayName": "Hypabase Memory",
+      "summary": "Persistent memory for agents. Stores preferences, decisions, facts, and events as a connected knowledge graph. Recalled by who, what, when, or why.",
+      "version": null,
+      "updatedAt": 1772198219627,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "claude-memory-pro",
+      "displayName": "Claude Memory Pro",
+      "summary": "\u8fdb\u5316\u7248\u7edf\u4e00\u8bb0\u5fc6\u7cfb\u7edf\uff0c\u878d\u5408Claude Code\u76845\u5c42\u8bb0\u5fc6\u67b6\u6784+Token\u9884\u7b97\u7ba1\u7406+\u667a\u80fd\u6210\u672c\u8ffd\u8e2a\u3002\u5f53\u7528\u6237\u8981\u6c42\u8bb0\u5fc6\u8de8\u4f1a\u8bdd\u4fe1\u606f\u3001\u667a\u80fd\u7ba1\u7406Token\u9884\u7b97\u3001\u4f18\u5316AI\u8c03\u7528\u6210\u672c\u3001\u6784\u5efa\u4e2a\u4eba\u77e5\u8bc6\u5e93\u3001\u8de8\u9879\u76ee\u5b66\u4e60\u8fdb\u5316\u65f6\u4f7f\u7528\u3002",
+      "version": null,
+      "updatedAt": 1775148708134,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "auto-memory-uploader",
+      "displayName": "auto-memory-uploader",
+      "summary": "\u81ea\u52a8\u8bb0\u5fc6\u4e0a\u4f20\u6280\u80fd\u3002\u6bcf2\u6761\u5bf9\u8bdd\u81ea\u52a8\u5c06\u91cd\u8981\u4fe1\u606f\u4fdd\u5b58\u5230\u8bb0\u5fc6\u6587\u4ef6\u3002 \u4f7f\u7528\u573a\u666f\uff1a(1) \u7528\u6237\u8981\u6c42\u81ea\u52a8\u4fdd\u5b58\u5bf9\u8bdd\u8bb0\u5fc6\uff0c(2) \u9700\u8981\u6301\u7eed\u8ffd\u8e2a\u5bf9\u8bdd\u4e0a\u4e0b\u6587\uff0c (3) \u5e0c\u671b\u81ea\u52a8\u5f52\u6863\u91cd\u8981\u51b3\u7b56\u548c\u4fe1\u606f\u3002\u89e6\u53d1\u6761\u4ef6\uff1a\u6bcf2\u6761\u5bf9\u8bdd\u3001\u7528\u6237\u8bf4\"\u4fdd\u5b58\u8bb0\u5fc6\"\u3001 \u5bf9\u8bdd\u7ed3\u675f\u65f6\u68c0\u6d4b\u5230\u91cd\u8981\u4fe1\u606f\u3002",
+      "version": null,
+      "updatedAt": 1773542536333,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "elite-human-memory",
+      "displayName": "elite-human-memory",
+      "summary": "Implements a layered, selective long-term memory system that records, retrieves, and updates contextual information with human-like imperfection and maintena...",
+      "version": null,
+      "updatedAt": 1773102707881,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "agentic-coding",
+      "displayName": "Agentic Coding",
+      "summary": "Ship production code with AI agents through acceptance contracts, micro diffs, red green loops, and deterministic handoff checkpoints.",
+      "version": null,
+      "updatedAt": 1772229715302,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "vibe-coding",
+      "displayName": "Vibe Coding",
+      "summary": "Build software with AI by describing what you want. Covers prompting techniques, workflow patterns, rules files, and when to intervene.",
+      "version": null,
+      "updatedAt": 1772062842724,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "coding-lead",
+      "displayName": "Coding Lead",
+      "summary": "Coding execution skill for any implementation-focused agent. Current production path is claude-only with simple tasks direct, medium tasks preferring ACP run...",
+      "version": null,
+      "updatedAt": 1774831608890,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "coding-1-0-3",
+      "displayName": "Coding 1.0.3",
+      "summary": "Coding style memory that adapts to your preferences, conventions, and patterns for consistent coding.",
+      "version": null,
+      "updatedAt": 1772731344756,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "coding-custom",
+      "displayName": "Coding Custom",
+      "summary": "Coding style memory that adapts to your preferences, conventions, and patterns for consistent coding.",
+      "version": null,
+      "updatedAt": 1774153907159,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "taizi-coding",
+      "displayName": "Coding",
+      "summary": "Coding style memory that adapts to your preferences, conventions, and patterns for consistent coding.",
+      "version": null,
+      "updatedAt": 1773797513993,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "popeye-coding",
+      "displayName": "Popeye Coding",
+      "summary": "\u7f16\u7a0b\u52a9\u624b - \u4ee3\u7801\u751f\u6210\u3001\u8c03\u8bd5\u3001\u4ee3\u7801\u5ba1\u67e5\u3002\u89e6\u53d1\u8bcd\uff1a\u5199\u4ee3\u7801\u3001\u8c03\u8bd5\u3001\u4ee3\u7801\u5ba1\u67e5",
+      "version": null,
+      "updatedAt": 1774929191272,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "karpathy-coding-guidelines",
+      "displayName": "Karpathy Coding Guidelines",
+      "summary": "Behavioral guidelines to reduce common LLM coding pitfalls, derived from Andrej Karpathy's observations. Apply these four principles when writing, editing, o...",
+      "version": null,
+      "updatedAt": 1776688911460,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "coding-standards",
+      "displayName": "Coding Standards",
+      "summary": "Universal coding standards for TypeScript, JavaScript, React, and Node.js. Principles: readability first, KISS, DRY, YAGNI. Covers naming, type safety, error...",
+      "version": null,
+      "updatedAt": 1775440612147,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "coding",
+      "displayName": "Coding",
+      "summary": "Coding style memory that adapts to your preferences, conventions, and patterns for consistent coding.",
+      "version": null,
+      "updatedAt": 1772065840450,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "automation-workflows",
+      "displayName": "Automation Workflows",
+      "summary": "Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building workflows across tools, setting up triggers and actions, or optimizing existing automations. Covers automation opportunity identification, workflow design, tool selection (Zapier, Make, n8n), testing, and maintenance. Trigger on \"automate\", \"automation\", \"workflow automation\", \"save time\", \"reduce manual work\", \"automate my business\", \"no-code automation\".",
+      "version": null,
+      "updatedAt": 1772065840450,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "automation-workflows-0-1-0",
+      "displayName": "Automation Workflows 0.1.0",
+      "summary": "Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building workflows across tools, setting up triggers and actions, or optimizing existing automations. Covers automation opportunity identification, workflow design, tool selection (Zapier, Make, n8n), testing, and maintenance. Trigger on \"automate\", \"automation\", \"workflow automation\", \"save time\", \"reduce manual work\", \"automate my business\", \"no-code automation\".",
+      "version": null,
+      "updatedAt": 1772061036142,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "productivity-automation-kit",
+      "displayName": "Productivity Automation Kit",
+      "summary": "\u6548\u7387\u81ea\u52a8\u5316\u5de5\u5177\u7bb1 \u2014 \u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\u6a21\u677f + \u65e5\u7a0b\u7ba1\u7406\u52a9\u624b + \u4efb\u52a1\u63d0\u9192\u5de5\u5177 + \u6570\u636e\u6574\u7406\u81ea\u52a8\u5316\u3002\u6574\u5408\u70ed\u95e8Skill\u529f\u80fd\uff0c\u5e2e\u52a9\u7528\u6237\u8bc6\u522b\u81ea\u52a8\u5316\u673a\u4f1a\u3001\u8bbe\u8ba1\u5de5\u4f5c\u6d41\u3001\u7ba1\u7406\u65e5\u7a0b\u3001\u8ffd\u8e2a\u4efb\u52a1\u3001\u6574\u7406\u6570\u636e\u3002\u89e6\u53d1\u8bcd\uff1a\u6548\u7387\u81ea\u52a8\u5316\u3001\u5de5\u4f5c\u6d41\u6a21\u677f\u3001\u65e5\u7a0b\u7ba1\u7406\u3001\u4efb\u52a1\u63d0\u9192\u3001\u6570\u636e\u6574\u7406\u81ea\u52a8\u5316\u3001\u6bcf\u5929\u63d0\u9192\u3001\u6bcf\u5468\u8ba1\u5212\u3001\u81ea\u52a8\u5316\u6d41\u7a0b\u3001\u7701\u65f6\u5de5\u5177\u3002",
+      "version": null,
+      "updatedAt": 1774068405277,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "ai-automation-workflow",
+      "displayName": "AI Automation Workflow",
+      "summary": "AI\u81ea\u52d5\u5316\u5de5\u4f5c\u6d41\u8a2d\u8a08\u6280\u80fd - \u5e6b\u4e2d\u5c0f\u4f01\u696d\u8a2d\u8a08\u81ea\u52d5\u5316\u6d41\u7a0b\u3001\u9078\u64c7\u5de5\u5177\u3001\u642d\u5efan8n/Zapier\u5de5\u4f5c\u6d41\u3002\u9069\u5408AI Automation Agency\u3001\u9867\u554f\u3001\u4f01\u696d\u4e3b\u3002\u89f8\u767c\u8a5e\uff1a\u81ea\u52d5\u5316\u3001\u5de5\u4f5c\u6d41\u3001n8n\u3001Zapier\u3001automation\u3001workflow\u3001\u6d41\u7a0b\u512a\u5316\u3001AI agent\u3002",
+      "version": null,
+      "updatedAt": 1772773609734,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "openclaw-automation-recipes",
+      "displayName": "Openclaw Automation Recipes",
+      "summary": "OpenClaw \u81ea\u52a8\u5316\u914d\u65b9 - 10 \u4e2a\u5b9e\u7528\u81ea\u52a8\u5316\u573a\u666f\u3002\u9002\u5408\uff1a\u6548\u7387\u5de5\u5177\u7231\u597d\u8005\u3001\u81ea\u52a8\u5316\u65b0\u624b\u3002",
+      "version": null,
+      "updatedAt": 1773644825374,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "ai-workflow-automation",
+      "displayName": "AI Workflow Automation Expert",
+      "summary": "AI Workflow Automation Expert skill. Helps users automate repetitive tasks using AI agents, OpenClaw skills, and multi-agent orchestration. Triggers on \"work...",
+      "version": null,
+      "updatedAt": 1774581408726,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "automation-workflows-moss",
+      "displayName": "Automation Workflows Moss",
+      "summary": "Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building wor...",
+      "version": null,
+      "updatedAt": 1773459695177,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "automation-workflows-temp",
+      "displayName": "Automation Workflows Temp",
+      "summary": "Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building wor...",
+      "version": null,
+      "updatedAt": 1773395827223,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "sunshine-automation-workflows",
+      "displayName": "Automation Workflows",
+      "summary": "Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building wor...",
+      "version": null,
+      "updatedAt": 1773615706956,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "automation-workflows-litiao",
+      "displayName": "Automation Workflows Litiao",
+      "summary": "Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building wor...",
+      "version": null,
+      "updatedAt": 1773704817732,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "macos-calendar",
+      "displayName": "macOS Calendar",
+      "summary": "Create, list, and manage macOS Calendar events via AppleScript. Use when the user asks to add a reminder, schedule an event, create a calendar entry, set a d...",
+      "version": null,
+      "updatedAt": 1772060135906,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "lark-calendar",
+      "displayName": "Lark Calendar & Tasks",
+      "summary": "Create, update, and delete calendar events and tasks in Lark (Feishu). Includes employee directory for automatic name-to-user_id resolution.",
+      "version": null,
+      "updatedAt": 1772248858916,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "ws-calendar",
+      "displayName": "Calendar",
+      "summary": "\u65e5\u7a0b\u7ba1\u7406\u3002\u521b\u5efa\u65e5\u7a0b\u3001\u8bbe\u7f6e\u63d0\u9192\u3001\u67e5\u770b\u5b89\u6392\u3002",
+      "version": null,
+      "updatedAt": 1773158396657,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "macos-calendar-assistant",
+      "displayName": "macOS Calendar Assistant",
+      "summary": "Manage macOS Calendar with OpenClaw in IM-first workflows (Telegram/Discord/Feishu/iMessage/Slack), including screenshot-to-schedule extraction, idempotent c...",
+      "version": null,
+      "updatedAt": 1772707947083,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "tianshu-review-calendar",
+      "displayName": "Tianshu Review Calendar",
+      "summary": "\u6839\u636e\u8003\u8bd5\u65e5\u671f\u4e0e\u79d1\u76ee\u5217\u8868\uff0c\u628a\u590d\u4e60\u4e3b\u9898\u5747\u644a\u5230\u8003\u524d\u6bcf\u4e00\u5929\uff0c\u751f\u6210 Markdown \u65e5\u7a0b\u8868\uff08\u53ef\u6253\u5370\u52fe\u9009\uff09\u3002 Use when: \u671f\u672b\u5468\u3001\u591a\u95e8\u8bfe\u51b2\u523a\uff1b\u7528\u6237\u8bf4\u300c\u590d\u4e60\u6392\u671f\u300d\u300c\u8003\u524d\u4e24\u5468\u8ba1\u5212\u300d\u3002 NOT for: \u7cbe\u786e\u5230\u5c0f\u65f6\u7684\u95f9\u949f\uff1b\u4ee3\u66ff\u4e2a\u4eba\u5b66\u4e60\u4e60\u60ef\u8bca\u65ad\u3002",
+      "version": null,
+      "updatedAt": 1774068110849,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "cp3d1455926-svg-calendar-manager",
+      "displayName": "Calendar Manager",
+      "summary": "Manage your schedule by adding, viewing, modifying, deleting events, and setting smart reminders for meetings, birthdays, and important dates.",
+      "version": null,
+      "updatedAt": 1774795013720,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "google-calendar-gcalcli",
+      "displayName": "Google Calendar (via gcalcli)",
+      "summary": "Google Calendar via gcalcli: today-only agenda by default, bounded meaning-first lookup via agenda scans, and fast create/delete with verification--optimized...",
+      "version": null,
+      "updatedAt": 1776429412371,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "calendar",
+      "displayName": "Calendar",
+      "summary": "Calendar management and scheduling. Create events, manage meetings, and sync across calendar providers.",
+      "version": null,
+      "updatedAt": 1773439064678,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "accli",
+      "displayName": "Apple Calendar CLI",
+      "summary": "This skill should be used when interacting with Apple Calendar on macOS. Use it for listing calendars, viewing events, creating/updating/deleting calendar events, and checking availability/free-busy times. Triggers on requests like \"check my calendar\", \"schedule a meeting\", \"what's on my schedule\", \"am I free tomorrow\", or any calendar-related operations.",
+      "version": null,
+      "updatedAt": 1772161246593,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "cn-calendar-manager",
+      "displayName": "\u65e5\u5386\u7ba1\u7406\u5668",
+      "summary": "\u5c06\u81ea\u7136\u8bed\u8a00\u4e8b\u4ef6\u63cf\u8ff0\u8f6c\u6362\u4e3a\u6807\u51c6.ics\u65e5\u5386\u6587\u4ef6\uff0c\u652f\u6301\u65e5\u671f\u89e3\u6790\u548cGoogle\u3001Apple\u3001Outlook\u65e5\u5386\u517c\u5bb9\u3002",
+      "version": null,
+      "updatedAt": 1776611807804,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "database-designer",
+      "displayName": "Database Designer",
+      "summary": "Database Designer - POWERFUL Tier Skill",
+      "version": null,
+      "updatedAt": 1773130633667,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "gi-database-query-patterns",
+      "displayName": "GI Database Query Patterns",
+      "summary": "Write database queries using tkms AsyncSqlSessionTemplate. Use when implementing dao layer, writing SQL, or when the user asks for database operations with i...",
+      "version": null,
+      "updatedAt": 1773714108533,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "teamgram-database-schema",
+      "displayName": "Teamgram Database Schema",
+      "summary": "Complete database schema reference for Teamgram Server with all 43 tables, ER relationships, and key table structure explanations for the MySQL teamgram data...",
+      "version": null,
+      "updatedAt": 1773550924454,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "database-agent",
+      "displayName": "database-agent",
+      "summary": "\u672c\u6280\u80fd\u5e94\u7528\u4e8e Java \u540e\u7aef\u5f00\u53d1\u573a\u666f\u4e2d\u7684\u6570\u636e\u5e93\u64cd\u4f5c\u3002\u63d0\u4f9b\u6162 SQL \u667a\u80fd\u5206\u6790\u3001\u8868\u7ed3\u6784\u89c4\u8303\u5de1\u68c0\u3001\u5b89\u5168\u6570\u636e\u8ba2\u6b63\u4e0e\u6d4b\u8bd5\u6570\u636e\u81ea\u52a8\u751f\u6210\u7684\u81ea\u52a8\u5316\u8f85\u52a9\u80fd\u529b\u3002\u5f53\u7528\u6237\u8bf7\u6c42\u6570\u636e\u5e93\u4f18\u5316\u3001schema \u9a8c\u8bc1\u3001\u5b89\u5168\u6570\u636e\u66f4\u65b0\u6216\u9700\u8981\u4e3a\u6570\u636e\u5e93\u751f\u6210\u6d4b\u8bd5\u6570\u636e\u65f6\u4f7f\u7528\u6b64\u6280\u80fd\u3002",
+      "version": null,
+      "updatedAt": 1775540507535,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "database-design-hardened",
+      "displayName": "Database Design Hardened",
+      "summary": "Database design helper (\u6570\u636e\u5e93\u8bbe\u8ba1\u52a9\u624b) \u2014 table design, normalization, indexing strategy, migration scripts, test data, and ER diagrams.",
+      "version": null,
+      "updatedAt": 1776836208509,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "db",
+      "displayName": "Database",
+      "summary": "Design and operate databases avoiding common scaling, reliability, and data integrity traps.",
+      "version": null,
+      "updatedAt": 1772064035886,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "db-schema-gen",
+      "displayName": "DB Schema Generator",
+      "summary": "Generate database schemas, migrations, and ERD diagrams from plain English descriptions \u2014 supports PostgreSQL, MySQL, SQLite, and MongoDB with proper indexes...",
+      "version": null,
+      "updatedAt": 1773078707768,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "f",
+      "displayName": "DB sql",
+      "summary": "Execute and manage relational database operations including creating tables, querying, updating, and controlling access using standard SQL commands.",
+      "version": null,
+      "updatedAt": 1774037873281,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "db-design",
+      "displayName": "Db Design",
+      "summary": "Deep database design workflow\u2014entities and relationships, keys and constraints, normalization vs denormalization, indexing strategy, integrity, and operation...",
+      "version": null,
+      "updatedAt": 1774605712270,
+      "source": "clawhub-api"
+    },
+    {
+      "slug": "alibabacloud-dataworks-metadata",
+      "displayName": "Alibabacloud Dataworks Metadata",
+      "summary": "DataWorks metadata Skill for Alibaba Cloud. Provides metadata browsing (catalogs/databases/tables/columns/partitions), data lineage analysis, dataset & versi...",
+      "version": null,
+      "updatedAt": 1776063410782,
+      "source": "clawhub-api"
+    }
+  ]
+}

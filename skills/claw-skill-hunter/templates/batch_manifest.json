@@ -1,0 +1,28 @@
+{
+  "batch_name": "batch-<theme>-<date>",
+  "description": "Skills matching theme: <theme>",
+  "created_at": "<ISO-8601>",
+  "created_by": "claw-skill-hunter/batch_builder.py",
+  "version": "1.0.0",
+  "theme": "<theme>",
+  "skills_count": 0,
+  "skills": [
+    {
+      "slug": "<skill-slug>",
+      "displayName": "<Skill Name>",
+      "owner": "<author-handle>",
+      "version": "<version>",
+      "changes_applied": 0,
+      "analysis_score": 0,
+      "readiness": "READY|ADAPTABLE|PARTIAL|INCOMPATIBLE",
+      "output_dir": "/home/ubuntu/skill-batches/<batch>/skills/<slug>"
+    }
+  ],
+  "stats": {
+    "total_searched": 0,
+    "total_analyzed": 0,
+    "total_compatible": 0,
+    "total_converted": 0,
+    "total_skipped": 0
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "categories": {
+    "ai-and-llms": {
+      "display_name": "AI & LLMs",
+      "use_cases": ["AI integration", "LLM orchestration", "prompt engineering", "model management"],
+      "search_queries": ["AI agent", "LLM integration", "prompt optimization"]
+    },
+    "browser-and-automation": {
+      "display_name": "Browser & Automation",
+      "use_cases": ["Web scraping", "browser automation", "form filling", "screenshot capture"],
+      "search_queries": ["web scraping", "browser automation", "puppeteer"]
+    },
+    "calendar-and-scheduling": {
+      "display_name": "Calendar & Scheduling",
+      "use_cases": ["Calendar management", "event scheduling", "reminders"],
+      "search_queries": ["calendar", "scheduling", "event management"]
+    },
+    "cli-utilities": {
+      "display_name": "CLI Utilities",
+      "use_cases": ["Command-line tools", "shell scripts", "system administration"],
+      "search_queries": ["CLI tool", "shell utility", "command line"]
+    },
+    "coding-agents-and-ides": {
+      "display_name": "Coding Agents & IDEs",
+      "use_cases": ["Code generation", "refactoring", "IDE integration", "pair programming"],
+      "search_queries": ["coding agent", "code generation", "refactoring"]
+    },
+    "communication": {
+      "display_name": "Communication",
+      "use_cases": ["Email", "Slack", "messaging", "notifications"],
+      "search_queries": ["email automation", "Slack integration", "messaging"]
+    },
+    "data-and-analytics": {
+      "display_name": "Data & Analytics",
+      "use_cases": ["Data analysis", "visualization", "ETL", "reporting"],
+      "search_queries": ["data analysis", "visualization", "analytics"]
+    },
+    "devops-and-cloud": {
+      "display_name": "DevOps & Cloud",
+      "use_cases": ["CI/CD", "deployment", "cloud infrastructure", "monitoring"],
+      "search_queries": ["devops", "deployment", "cloud infrastructure"]
+    },
+    "git-and-github": {
+      "display_name": "Git & GitHub",
+      "use_cases": ["Version control", "PR management", "code review", "repository management"],
+      "search_queries": ["git workflow", "GitHub automation", "code review"]
+    },
+    "image-and-video-generation": {
+      "display_name": "Image & Video Generation",
+      "use_cases": ["Image generation", "video editing", "media processing"],
+      "search_queries": ["image generation", "video processing", "media"]
+    },
+    "marketing-and-sales": {
+      "display_name": "Marketing & Sales",
+      "use_cases": ["Content marketing", "SEO", "lead generation", "CRM"],
+      "search_queries": ["marketing automation", "SEO", "sales"]
+    },
+    "media-and-streaming": {
+      "display_name": "Media & Streaming",
+      "use_cases": ["Audio processing", "video streaming", "podcast management"],
+      "search_queries": ["audio processing", "streaming", "media management"]
+    },
+    "notes-and-pkm": {
+      "display_name": "Notes & PKM",
+      "use_cases": ["Note-taking", "knowledge management", "Obsidian", "Notion"],
+      "search_queries": ["note-taking", "knowledge management", "PKM"]
+    },
+    "pdf-and-documents": {
+      "display_name": "PDF & Documents",
+      "use_cases": ["PDF processing", "document conversion", "OCR", "text extraction"],
+      "search_queries": ["PDF processing", "document conversion", "OCR"]
+    },
+    "productivity-and-tasks": {
+      "display_name": "Productivity & Tasks",
+      "use_cases": ["Task management", "project planning", "workflow automation"],
+      "search_queries": ["productivity", "task management", "workflow"]
+    },
+    "search-and-research": {
+      "display_name": "Search & Research",
+      "use_cases": ["Web search", "research automation", "information retrieval"],
+      "search_queries": ["web search", "research", "information retrieval"]
+    },
+    "security-and-passwords": {
+      "display_name": "Security & Passwords",
+      "use_cases": ["Security scanning", "password management", "vulnerability assessment"],
+      "search_queries": ["security", "vulnerability scanning", "password management"]
+    },
+    "self-hosted-and-automation": {
+      "display_name": "Self-Hosted & Automation",
+      "use_cases": ["Self-hosted services", "home automation", "server management"],
+      "search_queries": ["self-hosted", "automation", "server management"]
+    },
+    "speech-and-transcription": {
+      "display_name": "Speech & Transcription",
+      "use_cases": ["Speech-to-text", "transcription", "voice processing"],
+      "search_queries": ["transcription", "speech-to-text", "voice"]
+    },
+    "web-and-frontend-development": {
+      "display_name": "Web & Frontend Development",
+      "use_cases": ["Web development", "frontend frameworks", "CSS", "responsive design"],
+      "search_queries": ["web development", "frontend", "CSS framework"]
+    }
+  },
+  "source": "VoltAgent/awesome-openclaw-skills",
+  "total_categories": 20
+}

@@ -1,0 +1,12 @@
+{
+  "source": "clawhub",
+  "slug": "<slug>",
+  "converted_at": "<ISO-8601>",
+  "clawhub_url": "https://clawhub.ai/skills/<slug>",
+  "tool": "claw-skill-hunter/transform_skill.py",
+  "version": "1.0.0",
+  "original_name": "<displayName>",
+  "original_owner": "<owner>",
+  "original_version": "<version>",
+  "original_license": "<license>"
+}
