@@ -62,18 +62,25 @@ skills/claw-skill-hunter/
     └── converted_skill_template/      # Skeleton for new skills
 ```
 
-## Getting Started
+## Install This Skill on Manus
 
-To install this skill in your Manus environment:
+### Option 1: Import from GitHub (Recommended)
 
-1. Download or clone this repository.
-2. In Manus, go to **Settings > Skills > + Add**.
-3. Point it to the `skills/claw-skill-hunter/` directory.
-
-Alternatively, copy the directory directly into your sandbox:
-```bash
-cp -r skills/claw-skill-hunter /home/ubuntu/skills/
+1. Open [Manus](https://manus.im) and go to **Settings**
+2. Click **Skills** → **+ Add** → **Import from GitHub**
+3. Paste this repository link:
 ```
+https://github.com/simpliolabs/manus-open-claw-skill-hunter-and-developer
+```
+4. Done — the skill is now active and will trigger automatically when you mention "claw skill", "openclaw", or ask Manus to find/convert skills
+
+### Option 2: Upload Manually
+
+1. Download the skill files from the `skills/claw-skill-hunter/` directory in this repository
+2. In Manus, go to **Skills** → **+ Add** → **Upload a skill**
+3. Upload the `.zip` file
+
+> **Zero setup required.** Manus comes with Python pre-configured. The skill uses only standard libraries and the ClawHub public API — no API keys, no dependencies, no configuration. Just import and go.
 
 ## Data Sources
 
@@ -86,6 +93,14 @@ cp -r skills/claw-skill-hunter /home/ubuntu/skills/
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new transformation rules or improving the compatibility matrix.
+
+## Credits
+
+| Component | Author |
+|-----------|--------|
+| **Open Claw Skill Hunter and Developer** | [SimplioLabs](https://github.com/simpliolabs) — Nir Appelton |
+| **ClawHub API** | [OpenClaw](https://clawhub.ai) |
+| **Built with** | [Manus](https://manus.im) Skill Creator workflow |
 
 ## License
 
