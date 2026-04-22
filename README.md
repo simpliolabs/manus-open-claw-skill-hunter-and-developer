@@ -42,10 +42,9 @@ The skill activates automatically when you mention "claw skill", "openclaw", "cl
 
 ## Skill Files
 
-All Manus skill files live in the `skills/claw-skill-hunter/` directory:
+The repository is structured as a ready-to-import Manus skill:
 
 ```text
-skills/claw-skill-hunter/
 ├── SKILL.md                           # Core agent instructions (87 lines)
 ├── scripts/
 │   ├── fetch_claw_skills.py           # API integration & search
@@ -57,9 +56,12 @@ skills/claw-skill-hunter/
 │   ├── clawhub_api_reference.md       # API documentation
 │   ├── compatibility_matrix.md        # Conversion rules & scoring rubric
 │   └── category_map.json              # 20 categories with search queries
-└── templates/
-    ├── batch_manifest.json            # Template for batch outputs
-    └── converted_skill_template/      # Skeleton for new skills
+├── templates/
+│   ├── batch_manifest.json            # Template for batch outputs
+│   └── converted_skill_template/      # Skeleton for new skills
+├── README.md
+├── LICENSE
+└── CONTRIBUTING.md
 ```
 
 ## Install This Skill on Manus
@@ -76,7 +78,7 @@ https://github.com/simpliolabs/manus-open-claw-skill-hunter-and-developer
 
 ### Option 2: Upload Manually
 
-1. Download the skill files from the `skills/claw-skill-hunter/` directory in this repository
+1. Download this repository as a `.zip` file (Code → Download ZIP)
 2. In Manus, go to **Skills** → **+ Add** → **Upload a skill**
 3. Upload the `.zip` file
 
